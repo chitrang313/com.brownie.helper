@@ -208,7 +208,6 @@ public class FastObjectPool<T> : IPool where T : Component {
                 return null;
             }
 
-            // Expand: create directly, skip enqueue/dequeue round-trip
             obj = CreateExpanded();
         } else {
             obj = _poolQueue.Dequeue();

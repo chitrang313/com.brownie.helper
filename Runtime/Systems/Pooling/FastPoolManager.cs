@@ -302,7 +302,6 @@ public class FastPoolManager : MonoBehaviour {
             objPool = _pools[key];
         }
 
-        // Return all active group objects BEFORE spawning new ones
         ReturnGroup(group);
 
         List<T> result = new List<T>(count);
@@ -312,7 +311,6 @@ public class FastPoolManager : MonoBehaviour {
 
         FastObjectPool<T> pool = (FastObjectPool<T>)objPool;
 
-        // Spawn all objects first, parenting only — no sibling index yet
         for (int i = 0; i < count; i++) {
             T obj = pool.Get();
             obj.transform.SetParent(parent, false);
@@ -320,8 +318,6 @@ public class FastPoolManager : MonoBehaviour {
             groupList.Add((key, obj));
         }
 
-        // Apply sibling indices in a separate pass AFTER all objects are parented
-        // This guarantees correct 0,1,2,...,n order in the hierarchy
         for (int i = 0; i < result.Count; i++) {
             result[i].transform.SetSiblingIndex(i);
         }
