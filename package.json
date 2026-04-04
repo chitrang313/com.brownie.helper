@@ -1,12 +1,12 @@
 {
-    "name": "com.viitorcloud.helper",
-    "version": "1.0.0",
-    "displayName": "Helper Tool",
-    "description": "Unity Helper Package",
-    "unity": "2021.3",
-    "author": {
-        "name": "Viitor Cloud",
-        "email": "chitrang.patel@viitor.cloud",
-        "url": "https://viitorcloud.com/"
-    }
+	"name": "com.brownie.helper",
+	"version": "1.0.0",
+	"displayName": "Brownie Unity Helper Toolkit",
+	"description": "A collection of reusable utilities, tools, and extensions designed to simplify and accelerate Unity game development. Includes helpers for UI, gameplay systems, debugging, and common development workflows.",
+	"unity": "2021.3",
+	"author": {
+		"name": "Chitrang Patel",
+		"email": "chitrang313@gmail.com",
+		"url": "https://chitrang313.github.io/"
+	}
 }
